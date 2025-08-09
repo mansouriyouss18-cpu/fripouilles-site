@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FRIPOUILLES Services — Ménage & Entretien à domicile</title>
+  <meta name="description" content="FRIPOUILLES Services : ménage régulier, grand nettoyage, vitres, repassage. Devis gratuit, ponctualité et discrétion.">
+  <meta name="keywords" content="ménage à domicile, repassage, nettoyage, entretien, vitres, grand nettoyage">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+
+  <!-- Bootstrap CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand: #12b3b6;   /* turquoise propre */
+      --brand-2:#0c8c8f;  /* darker */
+      --accent:#ffd166;   /* accent chaleureux */
+      --ink:#14213d;      /* texte foncé */
+      --soft:#f7fbfc;     /* fond doux */
+    }
+    html{scroll-behavior:smooth}
+    body{color:var(--ink); background: #fff}
+    .navbar{box-shadow:0 2px 16px rgba(0,0,0,.05)}
+    .navbar-brand{font-weight:800; letter-spacing:.3px}
+    .brand-dot{color:var(--brand)}
+    .btn-brand{background:var(--brand); border-color:var(--brand)}
+    .btn-brand:hover{background:var(--brand-2); border-color:var(--brand-2)}
+    .text-brand{color:var(--brand)}
+    .bg-soft{background:var(--soft)}
+    .hero{
+      background: radial-gradient(1200px 600px at 80% -10%, #c9f3f4 0%, transparent 60%), linear-gradient(180deg,#fff, #f6ffff);
+    }
+    .hero-illus{
+      background: conic-gradient(from 180deg at 50% 50%, #fff 0deg, #e7fbfb 120deg, #fff 240deg, #e7fbfb 360deg);
+      border: 1px solid #e8f3f3; border-radius: 1.25rem;
+      box-shadow: 0 12px 40px rgba(18,179,182,.15);
+    }
+    .icon-pill{
+      width:48px;height:48px;border-radius:12px;
+      display:grid;place-items:center;background:#e9fbfb;color:var(--brand);
+      box-shadow: inset 0 0 0 2px rgba(18,179,182,.15);
+    }
+    .badge-accent{
+      background:var(--accent); color:#5a3a00; font-weight:700;
+    }
+    .card-pricing{
+      border:1px solid #eaf3f4; transition:.2s;
+    }
+    .card-pricing:hover{transform:translateY(-4px); box-shadow:0 12px 30px rgba(0,0,0,.06)}
+    .whatsapp-fab{
+      position: fixed; bottom: 18px; right: 18px; z-index: 1050;
+    }
+    .whatsapp-fab .btn{border-radius:999px; padding:.8rem 1rem}
+    .section-title .bar{
+      width:64px;height:6px;border-radius:6px;background:var(--brand);
+    }
+    .list-check li{margin-bottom:.4rem}
+    .list-check i{color:var(--brand)}
+    .required::after{content:" *"; color:#c1121f}
+    .map-embed{min-height:360px;border:0; width:100%; border-radius:1rem}
+    footer a{color:inherit}
+  </style>
+
+  <!-- JSON-LD LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "FRIPOUILLES Services",
+    "image": "",
+    "description": "Ménage et entretien à domicile : régulier, grand nettoyage, vitres, repassage.",
+    "areaServed": "Local",
+    "telephone": "+213600000000",
+    "email": "contact@fripouilles-services.com",
+    "url": "https://fripouilles-services.com",
+    "priceRange": "€€",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white sticky-top" aria-label="Navigation principale">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#top">
+      <span class="me-2 icon-pill"><i class="bi bi-stars"></i></span>
+      FRIPOUILLES <span class="brand-dot">&nbsp;Services</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Afficher le menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tarifs">Tarifs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#zone">Zone</a></li>
+        <li class="nav-item"><a class="nav-link" href="#avis">Avis</a></li>
+        <li class="nav-item"><a class="nav-link" href="#devis">Devis</a></li>
+      </ul>
+      <a href="#devis" class="btn btn-brand ms-lg-3 fw-semibold">Devis gratuit</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="top" class="hero py-5 py-lg-6">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <span class="badge badge-accent text-uppercase mb-3">Nouveau • Disponibilités rapides</span>
+        <h1 class="display-5 fw-bold">Votre maison, <span class="text-brand">notre priorité</span>.</h1>
+        <p class="lead">Ménage régulier, grand nettoyage, vitres et repassage. Ponctualité, discrétion et service sur-mesure.</p>
+        <div class="d-flex gap-2">
+          <a href="#devis" class="btn btn-brand btn-lg"><i class="bi bi-clipboard-check me-2"></i> Demander un devis</a>
+          <a href="#services" class="btn btn-outline-secondary btn-lg"><i class="bi bi-list-ul me-2"></i> Voir les services</a>
+        </div>
+        <div class="d-flex align-items-center gap-3 mt-4">
+          <div class="d-flex align-items-center"><i class="bi bi-shield-check me-2 text-brand"></i>Personnel vérifié</div>
+          <div class="d-flex align-items-center"><i class="bi bi-lightning-charge me-2 text-brand"></i>Intervention rapide</div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-illus p-4 p-md-5">
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="p-4 bg-white rounded-4 border h-100">
+                <div class="icon-pill mb-3"><i class="bi bi-brush"></i></div>
+                <h5 class="mb-1">Ménage régulier</h5>
+                <p class="text-secondary mb-0">Hebdo ou mensuel, au choix.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="p-4 bg-white rounded-4 border h-100">
+                <div class="icon-pill mb-3"><i class="bi bi-droplet"></i></div>
+                <h5 class="mb-1">Grand nettoyage</h5>
+                <p class="text-secondary mb-0">Printemps, état des lieux…</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="p-4 bg-white rounded-4 border h-100">
+                <div class="icon-pill mb-3"><i class="bi bi-windows"></i></div>
+                <h5 class="mb-1">Vitres & surfaces</h5>
+                <p class="text-secondary mb-0">Résultat sans traces.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="p-4 bg-white rounded-4 border h-100">
+                <div class="icon-pill mb-3"><i class="bi bi-bag-check"></i></div>
+                <h5 class="mb-1">Option repassage</h5>
+                <p class="text-secondary mb-0">Au domicile, soigné.</p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 small text-secondary"><i class="bi bi-geo-alt text-brand me-1"></i> Intervention locale • <i class="bi bi-clock-history text-brand mx-1"></i> 7j/7 sur demande</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- SERVICES -->
+<section id="services" class="py-5 bg-soft">
+  <div class="container">
+    <div class="section-title mb-4">
+      <h2 class="h1 fw-bold">Nos services</h2>
+      <div class="bar mt-2"></div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="h-100 p-4 bg-white rounded-4 border">
+          <div class="icon-pill mb-3"><i class="bi bi-house-heart"></i></div>
+          <h5>Ménage régulier</h5>
+          <p class="text-secondary">Entretien hebdo/mensuel selon votre rythme.</p>
+          <ul class="list-unstyled list-check">
+            <li><i class="bi bi-check2-circle me-2"></i>Sol, poussière, cuisine</li>
+            <li><i class="bi bi-check2-circle me-2"></i>Sanitaires & salle de bain</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="h-100 p-4 bg-white rounded-4 border">
+          <div class="icon-pill mb-3"><i class="bi bi-building"></i></div>
+          <h5>Pro après événements</h5>
+          <p class="text-secondary">Après réception, déménagement, travaux.</p>
+          <ul class="list-unstyled list-check">
+            <li><i class="bi bi-check2-circle me-2"></i>Désencombrement</li>
+            <li><i class="bi bi-check2-circle me-2"></i>Désinfection légère</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="h-100 p-4 bg-white rounded-4 border">
+          <div class="icon-pill mb-3"><i class="bi bi-windows"></i></div>
+          <h5>Vitres & encadrements</h5>
+          <p class="text-secondary">Intérieur/extérieur selon accès sécurisé.</p>
+          <ul class="list-unstyled list-check">
+            <li><i class="bi bi-check2-circle me-2"></i>Sans traces</li>
+            <li><i class="bi bi-check2-circle me-2"></i>Cadres & rails</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="h-100 p-4 bg-white rounded-4 border">
+          <div class="icon-pill mb-3"><i class="bi bi-bag-check"></i></div>
+          <h5>Option repassage</h5>
+          <p class="text-secondary">Chemises, linge de maison, pliage.</p>
+          <ul class="list-unstyled list-check">
+            <li><i class="bi bi-check2-circle me-2"></i>Au domicile</li>
+            <li><i class="bi bi-check2-circle me-2"></i>Conseils d’entretien</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section id="tarifs" class="py-5">
+  <div class="container">
+    <div class="section-title mb-4">
+      <h2 class="h1 fw-bold">Tarifs transparents</h2>
+      <div class="bar mt-2"></div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-pricing h-100 rounded-4">
+          <div class="card-body p-4">
+            <h5 class="card-title">À l’heure</h5>
+            <p class="text-secondary">Idéal pour besoin ponctuel</p>
+            <h3 class="fw-bold">À partir de  <span class="text-brand">— €/h</span></h3>
+            <ul class="list-unstyled list-check my-3">
+              <li><i class="bi bi-check2-circle me-2"></i>Produits/équipement possibles</li>
+              <li><i class="bi bi-check2-circle me-2"></i>Flexible</li>
+            </ul>
+            <a href="#devis" class="btn btn-outline-secondary w-100">Demander un devis</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-pricing h-100 rounded-4 border-2">
+          <div class="card-body p-4">
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="card-title mb-0">Formule régulière</h5>
+              <span class="badge bg-success-subtle text-success">Populaire</span>
+            </div>
+            <p class="text-secondary">Hebdomadaire ou mensuelle</p>
+            <h3 class="fw-bold">Sur devis</h3>
+            <ul class="list-unstyled list-check my-3">
+              <li><i class="bi bi-check2-circle me-2"></i>Créneau réservé</li>
+              <li><i class="bi bi-check2-circle me-2"></i>Tarif préférentiel</li>
+            </ul>
+            <a href="#devis" class="btn btn-brand w-100">Réserver un créneau</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="card card-pricing h-100 rounded-4">
+          <div class="card-body p-4">
+            <h5 class="card-title">Grand nettoyage</h5>
+            <p class="text-secondary">Printemps, état des lieux, après travaux</p>
+            <h3 class="fw-bold">Sur devis</h3>
+            <ul class="list-unstyled list-check my-3">
+              <li><i class="bi bi-check2-circle me-2"></i>Équipe dédiée</li>
+              <li><i class="bi bi-check2-circle me-2"></i>Check-list personnalisée</li>
+            </ul>
+            <a href="#devis" class="btn btn-outline-secondary w-100">Devis gratuit</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-secondary small mt-3">Les tarifs varient selon la surface, la fréquence et les options choisies. Un devis gratuit vous est envoyé sous 24h.</p>
+  </div>
+</section>
+
+<!-- ZONE D'INTERVENTION -->
+<section id="zone" class="py-5 bg-soft">
+  <div class="container">
+    <div class="section-title mb-4">
+      <h2 class="h1 fw-bold">Zone d’intervention</h2>
+      <div class="bar mt-2"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <p>Nous intervenons sur une zone locale. Indiquez votre adresse dans le devis pour vérifier l’éligibilité.</p>
+        <ul class="list-unstyled list-check">
+          <li><i class="bi bi-check2-circle me-2"></i>Centre-ville et périphérie</li>
+          <li><i class="bi bi-check2-circle me-2"></i>Accès sécurisé requis pour vitres extérieures</li>
+          <li><i class="bi bi-check2-circle me-2"></i>Frais de déplacement possibles hors zone</li>
+        </ul>
+      </div>
+      <div class="col-lg-6">
+        <!-- Remplacez l’URL ci-dessous par l’embed Google Maps de votre zone -->
+        <iframe class="map-embed"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.714108165255!2d2.377069315674163!3d48.86199267928708!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66df5e6a49ef3%3A0x8f5c4b1f9a03f3c!2s158%20Bd%20Voltaire%2C%2075011%20Paris%2C%20France!5e0!3m2!1sfr!2sfr!4v1691600000000!5m2!1sfr!2sfr"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte d'intervention">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section id="avis" class="py-5">
+  <div class="container">
+    <div class="section-title mb-4">
+      <h2 class="h1 fw-bold">Ce que disent nos clients</h2>
+      <div class="bar mt-2"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 bg-white rounded-4 border h-100">
+          <div class="d-flex align-items-center mb-2">
+            <i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill text-warning"></i>
+          </div>
+          <p class="mb-2">“Service impeccable, équipe ponctuelle et très soigneuse.”</p>
+          <div class="small text-secondary">— Samira, particulier</div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 bg-white rounded-4 border h-100">
+          <div class="d-flex align-items-center mb-2">
+            <i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star text-warning"></i>
+          </div>
+          <p class="mb-2">“Le grand nettoyage après déménagement a été parfait.”</p>
+          <div class="small text-secondary">— Karim, location saisonnière</div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="p-4 bg-white rounded-4 border h-100">
+          <div class="d-flex align-items-center mb-2">
+            <i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-fill me-1 text-warning"></i><i class="bi bi-star-half text-warning"></i>
+          </div>
+          <p class="mb-2">“Très bonne communication et résultat nickel. Je recommande.”</p>
+          <div class="small text-secondary">— Nadia, propriétaire</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEVIS -->
+<section id="devis" class="py-5 bg-soft">
+  <div class="container">
+    <div class="section-title mb-4">
+      <h2 class="h1 fw-bold">Demander un devis</h2>
+      <div class="bar mt-2"></div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <form class="p-4 p-md-5 bg-white rounded-4 border" id="quoteForm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label required" for="name">Nom complet</label>
+              <input class="form-control" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label required" for="phone">Téléphone</label>
+              <input class="form-control" id="phone" name="phone" type="tel" inputmode="tel" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label required" for="email">Email</label>
+              <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="address">Adresse (optionnel)</label>
+              <input class="form-control" id="address" name="address" autocomplete="street-address">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label required" for="service">Service souhaité</label>
+              <select class="form-select" id="service" name="service" required>
+                <option value="" selected>Choisir…</option>
+                <option>Ménage régulier</option>
+                <option>Grand nettoyage</option>
+                <option>Vitres</option>
+                <option>Repassage</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label required" for="frequency">Fréquence</label>
+              <select class="form-select" id="frequency" name="frequency" required>
+                <option value="" selected>Choisir…</option>
+                <option>Ponctuel</option>
+                <option>Hebdomadaire</option>
+                <option>Bimensuel</option>
+                <option>Mensuel</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label required" for="date">Date souhaitée</label>
+              <input class="form-control" id="date" name="date" type="date" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="time">Créneau préféré</label>
+              <select class="form-select" id="time" name="time">
+                <option value="" selected>Indifférent</option>
+                <option>Matin</option>
+                <option>Après-midi</option>
+                <option>Soir</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="message">Précisions</label>
+              <textarea class="form-control" id="message" name="message" rows="4" placeholder="Surface, particularités…"></textarea>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-3 mt-4">
+            <button class="btn btn-brand btn-lg" type="submit"><i class="bi bi-send me-2"></i> Envoyer</button>
+            <div class="form-text">Réponse sous 24h ouvrées.</div>
+          </div>
+        </form>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="p-4 p-md-5 bg-white rounded-4 border h-100">
+          <h5 class="mb-3">Pourquoi nous choisir ?</h5>
+          <ul class="list-unstyled list-check mb-4">
+            <li><i class="bi bi-check2-circle me-2"></i>Personnel formé et discret</li>
+            <li><i class="bi bi-check2-circle me-2"></i>Produits écologiques sur demande</li>
+            <li><i class="bi bi-check2-circle me-2"></i>Assurance responsabilité civile</li>
+            <li><i class="bi bi-check2-circle me-2"></i>Devis clair et sans surprise</li>
+          </ul>
+          <div class="p-3 rounded-3 bg-soft border">
+            <i class="bi bi-info-circle me-2 text-brand"></i>
+            Besoin urgent ? Écrivez-nous sur WhatsApp pour un créneau express.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <h5 class="fw-bold">FRIPOUILLES Services</h5>
+        <p class="text-secondary">Ménage et entretien à domicile. Confiance, propreté, efficacité.</p>
+        <div class="d-flex gap-2">
+          <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Google"><i class="bi bi-google"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <h6 class="fw-bold">Contact</h6>
+        <ul class="list-unstyled text-secondary">
+          <li><i class="bi bi-telephone me-2 text-brand"></i> +213 6 00 00 00 00</li>
+          <li><i class="bi bi-envelope me-2 text-brand"></i> contact@fripouilles-services.com</li>
+          <li><i class="bi bi-geo-alt me-2 text-brand"></i> Adresse locale</li>
+          <li><i class="bi bi-clock me-2 text-brand"></i> Lun–Sam 9:00–19:00</li>
+        </ul>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <h6 class="fw-bold">Liens</h6>
+        <ul class="list-unstyled">
+          <li><a href="#services">Nos services</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#devis">Demander un devis</a></li>
+          <li><a href="#avis">Avis</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="my-4">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <small class="text-secondary">© <span id="year"></span> FRIPOUILLES Services — Tous droits réservés.</small>
+      <small class="text-secondary mt-2 mt-md-0">Conception : Vous 😉</small>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<div class="whatsapp-fab">
+  <a class="btn btn-success d-flex align-items-center gap-2 shadow" target="_blank" rel="noopener" href="https://wa.me/213600000000?text=Bonjour%20FRIPOUILLES%20Services%2C%20je%20souhaite%20un%20devis.">
+    <i class="bi bi-whatsapp fs-5"></i> WhatsApp
+  </a>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // Année courante
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Empêcher dates passées sur le formulaire
+  (function(){
+    const d = new Date();
+    const pad = n => String(n).padStart(2,'0');
+    const min = d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate());
+    const input = document.getElementById('date');
+    if(input) input.setAttribute('min', min);
+  })();
+
+  // Soumission du formulaire (démo) — en production, remplacez par votre endpoint
+  document.getElementById('quoteForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(this).entries());
+    const subject = encodeURIComponent('Demande de devis — FRIPOUILLES Services');
+    const body = encodeURIComponent(
+      `Nom: ${data.name}\nTéléphone: ${data.phone}\nEmail: ${data.email}\nAdresse: ${data.address||''}\nService: ${data.service}\nFréquence: ${data.frequency}\nDate: ${data.date}\nCréneau: ${data.time||'Indifférent'}\n\nMessage:\n${data.message||''}`
+    );
+    window.location.href = `mailto:contact@fripouilles-services.com?subject=${subject}&body=${body}`;
+  });
+</script>
+
+</body>
+</html>
